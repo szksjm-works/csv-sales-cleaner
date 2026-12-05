@@ -85,6 +85,12 @@
 
 ## 5. 処理フロー
 
+各処理を担当するファイルと、それぞれの段階で出力されるものです。
+
+![機能構成図](docs/screenshots/architecture.png)
+
+文字だけで表すと、次の流れです。
+
 ```
 入力CSV
   │ ① ファイルの確認（存在・権限・空でないか）        … NGなら停止（終了コード1）
@@ -298,6 +304,7 @@ csv-sales-cleaner/
 ├── requirements-lock.txt  # 間接依存を含む全パッケージの版
 ├── DESIGN.md          # グラフ・資料のデザイン基準
 ├── scripts/generate_samples.py  # サンプルCSVの生成
+├── scripts/make_diagram.py      # 機能構成図（README用画像）の生成
 ├── data/              # サンプルCSV（架空データ）
 ├── tests/             # 自動テスト
 └── docs/screenshots/  # README用の画像
