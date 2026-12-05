@@ -1,0 +1,8 @@
+# 動作確認済み: macOS / Python 3.9.6（Python 3.10 以上は numpy の版を切り替えるが未検証）
+pandas==2.2.3
+numpy==2.0.2; python_version < "3.10"
+numpy==2.2.6; python_version >= "3.10"
+matplotlib==3.9.4
+# matplotlib 3.9 は pyparsing 3.3 で非推奨警告を出すため固定
+pyparsing==3.2.3
+pytest==8.3.5

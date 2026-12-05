@@ -1,0 +1,7 @@
+*.pyc
+.DS_Store
+.pytest_cache/
+.venv/
+__pycache__/
+output/
+portfolio/
